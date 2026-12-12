@@ -1,6 +1,6 @@
 # Troubleshooting and known issues
 
-[Overview](../Readme.md) · [Installation](installation.md) · [Manual](manual.md) · [Configuration](configuration.md)
+[Overview](../README.md) · [Installation](installation.md) · [Manual](manual.md) · [Configuration](configuration.md)
 
 Start with the observed command, the actual execution account and the selected state directory. UpdateWulf distinguishes cached information, connection problems and completed jobs; an empty cache or unsuccessful scan is not evidence of zero pending updates.
 
@@ -40,7 +40,7 @@ If the command is unavailable, run the source entry point with its real interpre
 | `NEEDS_ADMIN` | The native helper, its owner, configured `native_installer` route and member permission. | Follow the platform's [systemwide installation](installation.md). The program does not elevate itself. |
 | Update command returns after waiting 600 seconds | The job may still be running. | Check hub/native status and logs. Do not retry blindly or terminate the package manager. |
 | Job is `INTERRUPTED` after a restart | `executed-commands.json`, `installer.json` or the native helper's `status.json`, plus package-manager history. | Determine whether native work finished before deciding on a new request. Interrupted requests are deliberately not replayed automatically. |
-| `UNSUPPORTED` | Selected operating system/package manager. | Check the [implemented adapters](../Readme.md#requirements). There is no automatic fallback to winget, Flatpak, Snap or Homebrew. |
+| `UNSUPPORTED` | Selected operating system/package manager. | Check the [implemented adapters](../README.md#requirements). There is no automatic fallback to winget, Flatpak, Snap or Homebrew. |
 | Another process holds the daemon lock | Actual live worker and its state directory. | Keep the intended worker; disable the duplicate startup route. A leftover lock filename alone is not evidence of a live lock. |
 
 ## Connection and enrollment

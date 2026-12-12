@@ -1,6 +1,6 @@
 # Documentation and verification status
 
-[Overview](../Readme.md) · [Changes](changes.md) · [Design research](readme-design-research.md)
+[Overview](../README.md) · [Changes](changes.md) · [Design research](readme-design-research.md)
 
 **Reviewed:** 2026-11-12 (Europe/Paris).
 
@@ -12,13 +12,13 @@
 
 | Language | Entry file | Coverage |
 | :--- | :--- | :--- |
-| English | [Readme.md](../Readme.md) | Complete source entry page. |
-| German | [Readme.de.md](Readme.de.md) | Same onboarding, platform, installation, operations and limitations. |
-| French | [Readme.fr.md](Readme.fr.md) | Same scope. |
-| Russian | [Readme.ru.md](Readme.ru.md) | Same scope. |
-| Spanish | [Readme.es.md](Readme.es.md) | Same scope. |
-| Polish | [Readme.pl.md](Readme.pl.md) | Same scope. |
-| Portuguese | [Readme.pt.md](Readme.pt.md) | Same scope. |
+| English | [README.md](../README.md) | Complete source entry page. |
+| German | [../README.de.md](../README.de.md) | Same onboarding, platform, installation, operations and limitations. |
+| French | [../README.fr.md](../README.fr.md) | Same scope. |
+| Russian | [../README.ru.md](../README.ru.md) | Same scope. |
+| Spanish | [../README.es.md](../README.es.md) | Same scope. |
+| Polish | [../README.pl.md](../README.pl.md) | Same scope. |
+| Portuguese | [../README.pt.md](../README.pt.md) | Same scope. |
 
 The English entry point is at the repository root. The six translations share the documentation directory and link back to the English entry and to one another.
 
@@ -61,6 +61,6 @@ Use [the reusable template](README_TEMPLATE.md) for the same section coverage. W
 
 ## GitBook
 
-The repository includes [SUMMARY.md](../SUMMARY.md) and [.gitbook.yaml](../.gitbook.yaml) with `Readme.md` as the entry point. These files prepare the content for GitBook; they do not themselves establish an authenticated Git Sync connection. Git Sync wiring is an explicit GitBook UI operation. Select this public repository and `main`, using GitHub → GitBook for the initial import. See the primary [GitBook content-configuration documentation](https://gitbook.com/docs/docs-as-code/git-sync/content-configuration).
+The repository includes [SUMMARY.md](../SUMMARY.md) and [.gitbook.yaml](../.gitbook.yaml) with `README.md` as the entry point. These files prepare the content for GitBook; they do not themselves establish an authenticated Git Sync connection. Git Sync wiring is an explicit GitBook UI operation. Select this public repository and `main`, using GitHub → GitBook for the initial import. See the primary [GitBook content-configuration documentation](https://gitbook.com/docs/docs-as-code/git-sync/content-configuration).
 
 GitHub remains the source of the exact Markdown revisions. A separate GitBook content import is a publication snapshot unless an actual Git Sync connection has been configured and verified.

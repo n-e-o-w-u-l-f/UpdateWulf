@@ -2,13 +2,14 @@
 
 # UpdateWulf
 
+[English](README.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [Polski](README.pl.md) · [Português](README.pt.md)
+
 ### Your updates. Your systems. Your decision.
 
 **See pending updates across your computers. Start native package updates when you choose.**
 
 [Download](#download) · [Get started](#quick-start) · [Install](#installation) · [Manual](docs/manual.md) · [Troubleshooting](docs/troubleshooting.md)
 
-**English** · [Deutsch](docs/Readme.de.md) · [Français](docs/Readme.fr.md) · [Русский](docs/Readme.ru.md) · [Español](docs/Readme.es.md) · [Polski](docs/Readme.pl.md) · [Português](docs/Readme.pt.md)
 
 </div>
 

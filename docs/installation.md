@@ -1,6 +1,6 @@
 # Installation and operations
 
-[Overview](../Readme.md) · [Configuration](configuration.md) · [Manual](manual.md) · [Troubleshooting](troubleshooting.md)
+[Overview](../README.md) · [Configuration](configuration.md) · [Manual](manual.md) · [Troubleshooting](troubleshooting.md)
 
 Choose a user installation for your own command line and a worker in your account. Choose a systemwide installation when the worker must start with the machine and use a deliberately provisioned native package-update helper. Installing a system worker does not configure every account's shell.
 
@@ -9,7 +9,7 @@ These instructions describe the supplied installers. They are not a claim that a
 ## Before installation
 
 1. Use the account that will own the installation. For a machine service, prepare its service account and filesystem permissions using your operating system's normal administration tools. The installer does not create that account.
-2. Check the [platform requirements](../Readme.md#requirements). The core requires Python 3.9+. Application self-update additionally requires Git. Arch scanning needs `pacman`, `pacman-conf`, `vercmp` and a configured HTTPS mirror. Windows requires a real Python executable, Windows PowerShell, Windows Update Agent and Task Scheduler.
+2. Check the [platform requirements](../README.md#requirements). The core requires Python 3.9+. Application self-update additionally requires Git. Arch scanning needs `pacman`, `pacman-conf`, `vercmp` and a configured HTTPS mirror. Windows requires a real Python executable, Windows PowerShell, Windows Update Agent and Task Scheduler.
 3. Complete [hub, certificate and member setup](configuration.md#first-setup). Each worker needs its own member identity/token and a trusted HTTPS endpoint. The example JSON files contain placeholders, not a functioning enrollment.
 4. Keep `auto_self_update: false` and the member's `allow_install: false` during first setup. Enable package installation only after verifying the intended native helper and permissions.
 5. Preserve existing configuration, state, shell profiles, scheduler definitions and the previous source version. Check whether a worker is already running; do not start a second scheduler for the same installation.

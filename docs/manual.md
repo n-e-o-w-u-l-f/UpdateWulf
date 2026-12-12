@@ -1,6 +1,6 @@
 # UpdateWulf manual
 
-[Overview](../Readme.md) · [Installation](installation.md) · [Configuration](configuration.md) · [Troubleshooting](troubleshooting.md)
+[Overview](../README.md) · [Installation](installation.md) · [Configuration](configuration.md) · [Troubleshooting](troubleshooting.md)
 
 This manual describes the public 2.1.0 implementation. The repository commit identifies the exact source revision; the version string alone does not identify every documentation or maintenance change.
 

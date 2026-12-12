@@ -21,8 +21,8 @@ from urllib.parse import unquote, urlsplit
 
 
 README_FILES = (
-    "Readme.md", "docs/Readme.de.md", "docs/Readme.fr.md", "docs/Readme.ru.md",
-    "docs/Readme.es.md", "docs/Readme.pl.md", "docs/Readme.pt.md",
+    "README.md", "README.de.md", "README.fr.md", "README.ru.md",
+    "README.es.md", "README.pl.md", "README.pt.md",
 )
 REQUIRED_DOCS = (
     *README_FILES, "SUMMARY.md", "docs/manual.md", "docs/installation.md",

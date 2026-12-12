@@ -1,6 +1,6 @@
 # Changes
 
-[Overview](../Readme.md) · [Verification](documentation-status.md)
+[Overview](../README.md) · [Verification](documentation-status.md)
 
 ## Unreleased — documentation and installer maintenance, 2026-11-12
 

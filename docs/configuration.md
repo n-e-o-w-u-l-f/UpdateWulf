@@ -1,6 +1,6 @@
 # Configuration reference
 
-[Overview](../Readme.md) · [Installation](installation.md) · [Manual](manual.md) · [Troubleshooting](troubleshooting.md)
+[Overview](../README.md) · [Installation](installation.md) · [Manual](manual.md) · [Troubleshooting](troubleshooting.md)
 
 UpdateWulf uses JSON files outside its program directory. It does not create a working hub enrollment automatically. The provided [client](../examples/config.client.json), [hub](../examples/config.hub.json) and [operator](../examples/control.json) examples contain clearly marked placeholders and disabled package-install permission. Replace them with your own local settings before starting a service.
 

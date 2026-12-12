@@ -1,15 +1,15 @@
 # Table of contents
 
-* [UpdateWulf — English](Readme.md)
+* [UpdateWulf — English](README.md)
 
 ## Languages
 
-* [Deutsch](docs/Readme.de.md)
-* [Français](docs/Readme.fr.md)
-* [Русский](docs/Readme.ru.md)
-* [Español](docs/Readme.es.md)
-* [Polski](docs/Readme.pl.md)
-* [Português](docs/Readme.pt.md)
+* [Deutsch](README.de.md)
+* [Français](README.fr.md)
+* [Русский](README.ru.md)
+* [Español](README.es.md)
+* [Polski](README.pl.md)
+* [Português](README.pt.md)
 
 ## Handbook
 

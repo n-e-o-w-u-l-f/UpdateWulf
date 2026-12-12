@@ -11,9 +11,9 @@ from the ten first-party references documented in `readme-design-research.md`.
    placeholder with verified project information. Placeholder commands are text,
    not executable instructions. Use the correct shell language once commands are
    real and checked.
-2. Keep `Readme.md` (English) at the root. Place `Readme.de.md` (German),
-   `Readme.fr.md` (French), `Readme.ru.md` (Russian), `Readme.es.md` (Spanish),
-   `Readme.pl.md` (Polish) and `Readme.pt.md` (Portuguese) under `docs/`.
+2. Keep `README.md` (English) at the root. Place `../README.de.md` (German),
+   `../README.fr.md` (French), `../README.ru.md` (Russian), `../README.es.md` (Spanish),
+   `../README.pl.md` (Polish) and `../README.pt.md` (Portuguese) under `docs/`.
    Use the exact filename case.
 3. Preserve the native-language selector in every translation. Translate all
    user-facing explanations, section names and example comments. Keep actual
@@ -23,7 +23,7 @@ from the ten first-party references documented in `readme-design-research.md`.
    the README. Record the reviewed source revision and translation status in a
    documentation-status file.
 5. Use repository-relative links. The root scaffold links to pages under `docs/`.
-   In a translation, link to the English entry using `../Readme.md`, other
+   In a translation, link to the English entry using `../README.md`, other
    translations by filename and the handbook pages relative to `docs/`. Check
    navigation, assets and anchors with case sensitivity after moving a page.
 6. Add a logo, screenshot, animation or badge only if it is useful, appropriately
@@ -49,9 +49,9 @@ manual pages or change the links to the project's actual documentation.
 
 <One sentence explaining what the software does and who it helps.>
 
-[English](Readme.md) · [Deutsch](docs/Readme.de.md) · [Français](docs/Readme.fr.md) ·
-[Русский](docs/Readme.ru.md) · [Español](docs/Readme.es.md) · [Polski](docs/Readme.pl.md) ·
-[Português](docs/Readme.pt.md)
+[English](README.md) · [Deutsch](../README.de.md) · [Français](../README.fr.md) ·
+[Русский](../README.ru.md) · [Español](../README.es.md) · [Polski](../README.pl.md) ·
+[Português](../README.pt.md)
 
 **[Download](#download) · [Install](#installation) ·
 [Manual](docs/manual.md) · [Configure](docs/configuration.md) ·
