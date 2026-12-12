@@ -135,6 +135,8 @@ Estes instaladores não elevam os próprios privilégios. Uma instalação gerid
 
 <a id="everyday-examples"></a>
 
+No NetBSD, `python3 install_netbsd_root_cli.py --dry-run` valida os requisitos do lançador root sem escrever ficheiros. Execute como root no NetBSD, com o CLI do operador instalado. Use `--operator NOME` e `--bin-dir CAMINHO` quando necessário.
+
 ## Exemplos de utilização
 
 Substitua `workstation.local` por um nome de host comunicado ou registado, ou utilize o ID exato do membro. São aceites tanto a sintaxe que começa pelo host como a que começa pela ação.

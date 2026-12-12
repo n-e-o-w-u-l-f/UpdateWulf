@@ -131,6 +131,8 @@ Eine systemweite Installation stellt einen nativen Hintergrundprozess für den R
 
 Diese Installationsskripte erhöhen ihre Rechte nicht selbst. Eine systemweit verwaltete Installation verwendet ihre native Übergabe an die neue Programmversion und nicht das Selbstaktualisierungsprogramm der Benutzerinstallation.
 
+Auf NetBSD prüft `python3 install_netbsd_root_cli.py --dry-run` die Voraussetzungen des Root-Starters und bestätigt die Prüfung ohne Dateischreibzugriff. Als Root auf NetBSD und mit installiertem Bediener-CLI ausführen. Für abweichende Einstellungen `--operator NAME` und `--bin-dir PFAD` verwenden.
+
 ## Beispiele für den Alltag
 
 Ersetze `workstation.local` durch einen gemeldeten bzw. eingebundenen Hostnamen oder verwende die genaue Teilnehmer-ID. Sowohl die Schreibweise mit dem Hostnamen zuerst als auch die Schreibweise mit der Aktion zuerst wird akzeptiert.

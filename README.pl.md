@@ -127,6 +127,8 @@ Instalacja ogólnosystemowa oznacza systemowy proces roboczy i kontrolowane upra
 
 Te instalatory nie podnoszą samodzielnie swoich uprawnień. Instalacja zarządzana przez usługę systemową korzysta z systemowej procedury przełączenia wydania, a nie z instalatora samoaktualizacji użytkownika.
 
+W NetBSD polecenie `python3 install_netbsd_root_cli.py --dry-run` sprawdza wymagania programu uruchamiającego root bez zapisywania plików. Uruchom je jako root w NetBSD z zainstalowanym CLI operatora. W razie potrzeby użyj `--operator NAZWA` i `--bin-dir ŚCIEŻKA`.
+
 ## Przykłady codziennego użycia
 
 Zastąp `workstation.local` zgłoszoną lub zarejestrowaną nazwą komputera albo użyj dokładnego identyfikatora uczestnika. Akceptowane są oba porządki: najpierw komputer albo najpierw działanie.

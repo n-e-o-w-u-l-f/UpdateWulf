@@ -135,6 +135,8 @@ Ces installateurs n'élèvent pas leurs propres privilèges. Une installation g�
 
 <a id="everyday-examples"></a>
 
+Sous NetBSD, `python3 install_netbsd_root_cli.py --dry-run` vérifie les prérequis du lanceur root et confirme le contrôle sans écrire de fichiers. Lancer en root sous NetBSD, avec le programme opérateur installé. Utiliser `--operator NOM` et `--bin-dir CHEMIN` si nécessaire.
+
 ## Exemples courants
 
 Remplacez `workstation.local` par un nom d'hôte signalé ou inscrit, ou utilisez l'identifiant exact du membre. Les syntaxes commençant par l'hôte et par l'action sont toutes deux acceptées.

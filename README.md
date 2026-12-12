@@ -123,6 +123,8 @@ Systemwide means a native machine worker and controlled package-update privilege
 
 These installers do not elevate themselves. A machine-managed installation uses its native release handover, not the user-level self-update installer.
 
+On NetBSD, `python3 install_netbsd_root_cli.py --dry-run` validates the root shim prerequisites and prints a confirmation before any write. Run it on NetBSD as root with the documented operator CLI installed. Supply `--operator NAME` and `--bin-dir PATH` if your setup differs from the defaults.
+
 ## Everyday examples
 
 Replace `workstation.local` with a reported/enrolled hostname, or use the exact member ID. Host-first and action-first forms are both accepted.
